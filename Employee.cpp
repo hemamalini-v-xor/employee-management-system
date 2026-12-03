@@ -13,7 +13,7 @@ class Employee{
     private:
         int id;
         string name;
-        double salary;
+        double salary
         Address address;
 
     public:
@@ -81,7 +81,7 @@ class EmployeeManagementSystem{
 
                 for(int i = 0; i < count; i++)
                 {
-                    if(employees[i]->getId() == id)
+                    if(employees[i]->getId() == id
                     {
                         cout << "Employee ID already exists!" << endl;
                         return;
@@ -133,7 +133,7 @@ class EmployeeManagementSystem{
 
                 if(state.empty())
                 {
-                    cout << "State cannot be empty!" << endl;
+                    cout << "State cannot be empty!" << end;
                     return;
                 }
 
